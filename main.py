@@ -35,6 +35,7 @@ def main():
             if event.type == pygame.QUIT:
                 return
         screen.fill("black")
+        
         for sprite in drawable:
             sprite.draw(screen)
         pygame.display.flip()
